@@ -1,0 +1,56 @@
+Build an interactive “Crime Scene Investigation Simulator” in the current workspace.
+
+First, inspect the existing project structure and identify its framework, language, and conventions. Work with the existing stack rather than replacing it. If the workspace is empty, choose a simple, maintainable stack and explain your choice before implementing.
+
+## Goal
+Create a polished, playable application where users investigate fictional criminal cases by examining scenes, collecting and connecting clues, interviewing suspects, and making a final accusation.
+
+## Core requirements
+1. Support multiple fictional investigations, with a case-selection screen.
+2. Show each case’s premise, crime-scene description, and investigation status.
+3. Provide an interactive crime scene where players can inspect locations or objects to discover evidence.
+4. Maintain a suspect database for each case, including profiles, motives, alibis, and relationships.
+5. Let players interview suspects. Responses should vary based on the case, discovered evidence, and previous choices.
+6. Track discovered clues and display them in an investigation notebook.
+7. Let players examine relationships between clues and record their theories.
+8. Provide a final accusation flow where players select a suspect and submit their reasoning.
+9. Validate the accusation against the case solution and provide a clear outcome.
+10. Calculate an investigation score based on factors such as evidence found, correct conclusions, and hints used.
+11. Save and load progress so players can leave and resume an investigation.
+
+## Gameplay and interface
+- Make the interface responsive, accessible, and easy to navigate.
+- Clearly distinguish undiscovered evidence, discovered evidence, interview notes, and player theories.
+- Give useful feedback when an action reveals a clue, updates a suspect’s profile, or unlocks new dialogue.
+- Include a way to restart a case, with confirmation before progress is cleared.
+- Provide sensible loading, empty, and error states where relevant.
+
+## Case content
+Include at least two complete fictional cases. Each should have:
+- A crime-scene description
+- Several discoverable clues
+- Multiple suspects with distinct motives and alibis
+- Interview dialogue with evidence-dependent responses
+- Clue relationships that help identify the culprit
+- A defined solution and scoring criteria
+
+Keep all scenarios fictional and non-graphic.
+
+## Implementation guidance
+- Model cases, suspects, evidence, interviews, clue relationships, and progress as structured data rather than scattering case-specific logic throughout the UI.
+- Separate game state and investigation logic from presentation.
+- Make branching dialogue and case outcomes straightforward to extend.
+- Persist progress using the project’s existing storage approach. If none exists, use browser local storage for a web app or an appropriate local persistence mechanism for the current platform.
+- Do not expose the solution prematurely in the normal player experience.
+- Add tests for key investigation logic, save/load behavior, accusation validation, and scoring where the project supports tests.
+
+## Advanced features
+After the core experience works, implement any of these that fit the existing project without destabilizing it:
+- A custom case creator
+- Branching storylines and multiple outcomes
+- Randomly selected suspects
+- Evidence analysis tools
+- Interactive crime-scene maps
+
+## Delivery
+Implement the application, not just a mockup or plan. Run the available tests, linting, and build checks. Fix issues caused by your changes. Finish with a short summary of what you built, how to run it, and any known limitations.
